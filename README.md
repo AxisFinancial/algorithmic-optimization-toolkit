@@ -63,7 +63,7 @@ Once you have optimized your code, you can export the benchmark report as a PDF 
 
 ### 🔗 Ready to optimize your algorithms?
 
-[![Get Toolkit](https://img.shields.io/badge/⚡_GET_TOOLKIT-0F2027?style=for-the-badge&logoColor=white)](https://share.google/Lv3x1Y8QmdVYVkkik)
+[![Get Toolkit](https://img.shields.io/badge/⚡_GET_TOOLKIT-0F2027?style=for-the-badge&logoColor=white)](https://share.google/5PSKQZ6nIYge9Fckt)
 
 </div>
 
@@ -83,7 +83,7 @@ The optimized approach uses a Hash Map. By storing the numbers in a dictionary a
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-2C5364?style=for-the-badge&logoColor=white)](https://share.google/Lv3x1Y8QmdVYVkkik)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-2C5364?style=for-the-badge&logoColor=white)](https://share.google/5PSKQZ6nIYge9Fckt)
 
 </div>
 
@@ -136,7 +136,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start optimizing your code today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/Lv3x1Y8QmdVYVkkik)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/5PSKQZ6nIYge9Fckt)
 
 <sub>Crafted with precision and ❤️ by the Algorithmic Optimization Toolkit community</sub>
 
